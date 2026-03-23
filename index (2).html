@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telltale Languages · Every language tells a story</title>
+<meta name="description" content="Specialist language teaching in English, Serbian, Croatian and Slovak. Groups, coaching, community and neurodiverse support. Bratislava · Vienna · Online.">
+<meta property="og:title" content="Telltale Languages">
+<meta property="og:description" content="Every language tells a story. Language teaching for every kind of mind.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Cinzel:wght@400;600&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- ============================================================
+     TELLTALE LANGUAGES · WEBMAKER-READY TEMPLATE
+     ============================================================
+     HOW TO USE THIS FILE:
+     ─────────────────────
+     WIXSITE / SQUARESPACE / WEBFLOW:
+       Use "Embed Code" or "Custom HTML" block and paste sections.
+       Or upload as a full custom page.
+
+     GITHUB PAGES (recommended — free):
+       1. Create repo "telltalelanguages" on github.com
+       2. Upload this file as index.html
+       3. Settings → Pages → Deploy from main branch
+       4. Live at: yourusername.github.io/telltalelanguages
+
+     CANVA WEBSITES:
+       Copy text content from each section below.
+       Use colour hex codes for brand consistency.
+
+     COLOURS:
+       Main Gold:     #c9a84c
+       Midnight:      #08080f
+       Cream:         #f0e6d3
+       Teal (Learning): #2a6a7a
+       Navy (Wonders):  #0a1628
+       Forest (Voices): #1a3a2a
+
+     FONTS:
+       Display: Playfair Display (Google Fonts)
+       Body:    EB Garamond (Google Fonts)
+       Labels:  Cinzel (Google Fonts)
+       UI:      Raleway (Google Fonts)
+     ============================================================ -->
+
+<style>
+/* ── RESET & BASE ─────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  background: #08080f;
+  color: #f0e6d3;
+  font-family: 'EB Garamond', Georgia, serif;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+/* ── CSS VARIABLES ───────────────────────────────────── */
+:root {
+  --midnight: #08080f;
+  --dark:     #0f0f1a;
+  --gold:     #c9a84c;
+  --gold-l:   #e8d49a;
+  --gold-p:   #fdf8ef;
+  --cream:    #f0e6d3;
+  --cream-d:  #b8a890;
+  --muted:    #6a5a4a;
+  --white:    #ffffff;
+  --border:   rgba(201,168,76,.2);
+  --teal:     #2a6a7a;
+  --teal-l:   #4a9aaa;
+  --navy:     #0a1628;
+  --yellow:   #f5c518;
+  --forest:   #1a3a2a;
+  --sage:     #7aaa8a;
+  --sage-l:   #a8c8b4;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'EB Garamond', Georgia, serif;
+  --font-label:   'Cinzel', serif;
+  --font-ui:      'Raleway', sans-serif;
+}
+
+/* ── NAVIGATION ─────────────────────────────────────── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 900;
+  height: 68px; padding: 0 5vw;
+  display: flex; align-items: center; justify-content: space-between;
+  background: rgba(8,8,15,.97);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+.nav-logo { display: flex; align-items: center; gap: 10px; }
+.nav-feather { font-size: 20px; color: var(--gold); }
+.nav-brand {
+  font-family: var(--font-label); font-size: 12px;
+  letter-spacing: 3px; color: var(--gold); line-height: 1.2;
+}
+.nav-brand span {
+  display: block; font-size: 8px; letter-spacing: 4px;
+  color: var(--cream-d); margin-top: 1px; font-family: var(--font-ui);
+}
+.nav-links { display: flex; align-items: center; gap: 4px; list-style: none; }
+.nav-links a {
+  font-family: var(--font-ui); font-size: 10px; letter-spacing: 1.5px;
+  color: var(--cream-d); text-transform: uppercase; padding: 6px 10px;
+  transition: color .2s;
+}
+.nav-links a:hover { color: var(--gold); }
+.nav-cta {
+  font-family: var(--font-label) !important; font-size: 9px !important;
+  letter-spacing: 2px !important; border: 1px solid var(--gold) !important;
+  color: var(--gold) !important; padding: 9px 18px !important; margin-left: 8px;
+  transition: all .2s !important;
+}
+.nav-cta:hover { background: var(--gold) !important; color: var(--midnight) !important; }
+.nav-sep { width: 1px; height: 24px; background: var(--border); margin: 0 6px; }
+.nav-sub a {
+  font-size: 8px !important; letter-spacing: 2px !important;
+  border: 1px solid var(--border) !important; padding: 5px 10px !important;
+}
+.nav-sub a.teal { color: var(--teal-l) !important; }
+.nav-sub a.teal:hover { border-color: var(--teal-l) !important; }
+.nav-sub a.yellow { color: var(--yellow) !important; }
+.nav-sub a.yellow:hover { border-color: var(--yellow) !important; }
+.nav-sub a.forest { color: var(--sage) !important; }
+.nav-sub a.forest:hover { border-color: var(--sage) !important; }
+
+/* ── HERO ────────────────────────────────────────────── */
+.hero {
+  min-height: 100vh;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  text-align: center; padding: 120px 5vw 80px;
+  position: relative; overflow: hidden;
+  background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(201,168,76,.07) 0%, transparent 60%),
+              var(--midnight);
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a84c' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  pointer-events: none;
+}
+.hero-feather {
+  font-size: 48px; margin-bottom: 24px;
+  filter: drop-shadow(0 0 16px rgba(201,168,76,.4));
+  animation: float 6s ease-in-out infinite;
+}
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+.hero-eyebrow {
+  font-family: var(--font-label); font-size: 9px; letter-spacing: 6px;
+  color: var(--gold); margin-bottom: 20px;
+}
+.hero-title {
+  font-family: var(--font-display); font-size: clamp(48px,8vw,96px);
+  font-weight: 900; line-height: 1.0; color: var(--cream); margin-bottom: 12px;
+}
+.hero-title .gold { color: var(--gold); }
+.hero-title .italic { font-style: italic; }
+.hero-tagline {
+  font-family: var(--font-body); font-size: clamp(16px,2.5vw,22px);
+  font-style: italic; color: var(--cream-d); margin-bottom: 36px;
+}
+.hero-langs {
+  display: flex; gap: 10px; flex-wrap: wrap;
+  justify-content: center; margin-bottom: 40px;
+}
+.lang-pill {
+  font-family: var(--font-label); font-size: 9px; letter-spacing: 3px;
+  padding: 7px 16px; border: 1px solid var(--border); color: var(--gold-l);
+}
+.hero-ctas { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+.btn {
+  font-family: var(--font-label); font-size: 10px; letter-spacing: 3px;
+  padding: 14px 30px; display: inline-block; transition: all .2s;
+}
+.btn-primary { background: var(--gold); color: var(--midnight); border: 2px solid var(--gold); }
+.btn-primary:hover { background: var(--gold-l); border-color: var(--gold-l); transform: translateY(-2px); }
+.btn-outline { border: 1px solid var(--border); color: var(--cream-d); }
+.btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+.hero-quote {
+  font-family: var(--font-body); font-style: italic; font-size: 12px;
+  color: var(--muted); margin-top: 48px; max-width: 480px;
+}
+
+/* ── SECTIONS SHARED ─────────────────────────────────── */
+section { padding: 80px 5vw; }
+.section-inner { max-width: 1200px; margin: 0 auto; }
+.section-title {
+  font-family: var(--font-display); font-size: clamp(28px,4vw,48px);
+  font-weight: 700; color: var(--cream); line-height: 1.15; margin-bottom: 16px;
+}
+.section-title .italic { font-style: italic; }
+.section-title .gold { color: var(--gold); }
+.eyebrow {
+  font-family: var(--font-label); font-size: 9px; letter-spacing: 6px;
+  color: var(--gold); margin-bottom: 16px; display: block;
+}
+.gold-rule { width: 48px; height: 1px; background: var(--gold); margin: 20px 0; }
+.section-intro {
+  font-family: var(--font-body); font-size: 17px; font-style: italic;
+  color: var(--cream-d); line-height: 1.75; max-width: 600px; margin-bottom: 48px;
+}
+
+/* ── FOUR PILLARS ────────────────────────────────────── */
+.pillars { background: var(--dark); }
+.pillars-intro { text-align: center; margin-bottom: 48px; }
+.pillars-intro .gold-rule { margin: 20px auto; }
+.pillars-grid {
+  display: grid; grid-template-columns: repeat(4,1fr); gap: 2px;
+}
+.pillar {
+  padding: 44px 28px; position: relative; overflow: hidden;
+  transition: transform .3s; cursor: pointer;
+}
+.pillar:hover { transform: translateY(-4px); }
+.pillar-accent { position: absolute; top: 0; left: 0; right: 0; height: 3px; }
+.p-languages { background: var(--midnight); border: 1px solid var(--border); }
+.p-languages .pillar-accent { background: var(--gold); }
+.p-languages .pillar-label { color: var(--gold); }
+.p-languages .pillar-link { color: var(--gold); }
+.p-learning { background: #061518; border: 1px solid rgba(74,154,170,.2); }
+.p-learning .pillar-accent { background: var(--teal-l); }
+.p-learning .pillar-label { color: var(--teal-l); }
+.p-learning .pillar-link { color: var(--teal-l); }
+.p-wonders { background: var(--navy); border: 1px solid rgba(245,197,24,.2); }
+.p-wonders .pillar-accent { background: var(--yellow); }
+.p-wonders .pillar-label { color: var(--yellow); }
+.p-wonders .pillar-link { color: var(--yellow); }
+.p-voices { background: var(--forest); border: 1px solid rgba(122,170,138,.2); }
+.p-voices .pillar-accent { background: var(--sage); }
+.p-voices .pillar-label { color: var(--sage); }
+.p-voices .pillar-link { color: var(--sage); }
+.pillar-icon { font-size: 36px; margin-bottom: 18px; display: block; }
+.pillar-label {
+  font-family: var(--font-label); font-size: 8px; letter-spacing: 4px; margin-bottom: 8px;
+}
+.pillar-name {
+  font-family: var(--font-display); font-size: 24px; font-weight: 700;
+  color: var(--cream); margin-bottom: 12px; line-height: 1.2;
+}
+.pillar-desc {
+  font-family: var(--font-body); font-size: 14px; color: var(--cream-d);
+  line-height: 1.65; margin-bottom: 20px;
+}
+.pillar-link {
+  font-family: var(--font-label); font-size: 8px; letter-spacing: 3px;
+}
+
+/* ── ABOUT SNAPSHOT ──────────────────────────────────── */
+.about { background: var(--midnight); }
+.about-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.about-quote {
+  font-family: var(--font-display); font-size: clamp(20px,3vw,32px);
+  font-style: italic; color: var(--cream); line-height: 1.35; margin-bottom: 24px;
+}
+.about-quote .gold { color: var(--gold); }
+.about-body {
+  font-family: var(--font-body); font-size: 16px; color: var(--cream-d);
+  line-height: 1.8; margin-bottom: 24px;
+}
+.about-stats {
+  display: grid; grid-template-columns: repeat(3,1fr); gap: 2px; margin-top: 32px;
+}
+.stat { padding: 20px 16px; background: var(--dark); text-align: center; }
+.stat-num {
+  font-family: var(--font-display); font-size: 32px; font-weight: 900;
+  color: var(--gold); display: block; margin-bottom: 4px;
+}
+.stat-lbl { font-family: var(--font-label); font-size: 8px; letter-spacing: 3px; color: var(--cream-d); }
+.about-portrait {
+  aspect-ratio: 3/4; background: var(--dark);
+  border: 1px solid var(--border); display: flex;
+  align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+}
+.portrait-placeholder {
+  text-align: center; padding: 40px;
+}
+.portrait-placeholder .icon { font-size: 48px; margin-bottom: 16px; display: block; color: var(--gold); }
+.portrait-placeholder p {
+  font-family: var(--font-label); font-size: 8px; letter-spacing: 3px;
+  color: var(--muted);
+}
+
+/* ── PROGRAMMES PREVIEW ──────────────────────────────── */
+.programmes { background: var(--dark); }
+.progs-header { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: end; margin-bottom: 48px; }
+.progs-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2px; }
+.prog {
+  padding: 32px 24px; background: var(--midnight);
+  border: 1px solid var(--border); border-top: 3px solid var(--gold);
+  transition: border-color .2s, transform .2s;
+}
+.prog:hover { border-top-color: var(--gold-l); transform: translateY(-3px); }
+.prog-icon { font-size: 28px; margin-bottom: 14px; display: block; }
+.prog-name {
+  font-family: var(--font-display); font-size: 18px; font-weight: 700;
+  color: var(--cream); margin-bottom: 4px;
+}
+.prog-tag {
+  font-family: var(--font-label); font-size: 8px; letter-spacing: 3px;
+  color: var(--gold); margin-bottom: 12px; display: block;
+}
+.prog-desc {
+  font-family: var(--font-body); font-size: 14px; color: var(--cream-d);
+  line-height: 1.6; margin-bottom: 14px;
+}
+.prog-price {
+  font-family: var(--font-label); font-size: 10px; color: var(--gold-l); letter-spacing: 1px;
+}
+
+/* ── CONTACT ─────────────────────────────────────────── */
+.contact { background: var(--midnight); text-align: center; }
+.contact-inner { max-width: 680px; margin: 0 auto; }
+.contact-title {
+  font-family: var(--font-display); font-size: clamp(32px,5vw,58px);
+  font-weight: 300; color: var(--cream); line-height: 1.05; margin-bottom: 12px;
+}
+.contact-title .italic { font-style: italic; }
+.contact-title .gold { color: var(--gold); }
+.contact-sub {
+  font-family: var(--font-body); font-style: italic; font-size: 17px;
+  color: var(--cream-d); margin-bottom: 40px; line-height: 1.65;
+}
+.contact-cards {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-bottom: 28px;
+}
+.contact-card {
+  background: var(--dark); border: 1px solid var(--border);
+  padding: 28px 20px; display: block; transition: border-color .2s;
+}
+.contact-card:hover { border-color: var(--gold); }
+.contact-card-icon { font-size: 20px; margin-bottom: 10px; display: block; }
+.contact-card-label {
+  font-family: var(--font-label); font-size: 8px; letter-spacing: 3px;
+  color: var(--gold); margin-bottom: 5px; display: block;
+}
+.contact-card-val { font-family: var(--font-body); font-size: 14px; color: var(--cream-d); }
+.contact-note {
+  font-family: var(--font-body); font-style: italic; font-size: 14px;
+  color: var(--muted); line-height: 1.65;
+}
+
+/* ── FOOTER ──────────────────────────────────────────── */
+footer { background: #050508; border-top: 1px solid var(--border); padding: 48px 5vw 32px; }
+.footer-top {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  flex-wrap: wrap; gap: 32px; margin-bottom: 32px;
+  max-width: 1200px; margin-left: auto; margin-right: auto;
+}
+.footer-brand-name {
+  font-family: var(--font-label); font-size: 14px; letter-spacing: 3px;
+  color: var(--gold); margin-bottom: 6px;
+}
+.footer-tagline {
+  font-family: var(--font-body); font-style: italic; font-size: 14px;
+  color: var(--muted); margin-bottom: 12px;
+}
+.footer-family {
+  display: flex; gap: 12px; flex-wrap: wrap;
+}
+.footer-family a {
+  font-family: var(--font-label); font-size: 8px; letter-spacing: 2px;
+  color: var(--muted); padding: 4px 10px; border: 1px solid rgba(255,255,255,.06);
+  transition: color .2s;
+}
+.footer-family a:hover { color: var(--gold); }
+.footer-contact {
+  font-family: var(--font-body); font-size: 13px; color: var(--muted);
+  line-height: 1.8; text-align: right;
+}
+.footer-base {
+  max-width: 1200px; margin: 0 auto;
+  border-top: 1px solid rgba(255,255,255,.05); padding-top: 20px;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 12px;
+}
+.footer-copy {
+  font-family: var(--font-ui); font-size: 11px; color: var(--muted);
+}
+
+/* ── RESPONSIVE ──────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .pillars-grid { grid-template-columns: 1fr 1fr; }
+  .progs-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .pillars-grid { grid-template-columns: 1fr; }
+  .about-inner { grid-template-columns: 1fr; }
+  .progs-header { grid-template-columns: 1fr; }
+  .progs-grid { grid-template-columns: 1fr; }
+  .contact-cards { grid-template-columns: 1fr; }
+  .footer-top { flex-direction: column; }
+  .footer-contact { text-align: left; }
+  .footer-base { flex-direction: column; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav>
+  <div class="nav-logo">
+    <span class="nav-feather">✒</span>
+    <div class="nav-brand">
+      TELLTALE LANGUAGES
+      <span>Every language tells a story</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#programmes">Programmes</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li class="nav-sep"></li>
+    <li class="nav-sub"><a href="telltale-learning.html" class="teal">Learning</a></li>
+    <li class="nav-sub"><a href="telltale-wonders.html" class="yellow">Wonders</a></li>
+    <li class="nav-sub"><a href="telltale-voices.html" class="forest">Voices</a></li>
+    <li><a href="#contact" class="nav-cta">Book a Session</a></li>
+  </ul>
+</nav>
+
+<!-- ============================================================
+     HERO SECTION
+     Replace the tagline, languages and CTA text as needed.
+     ============================================================ -->
+<section class="hero" id="home">
+  <span class="hero-feather">✒</span>
+  <span class="eyebrow">Bratislava · Online · Reachable from Vienna</span>
+  <h1 class="hero-title">
+    Telltale<br>
+    <span class="italic gold">Languages</span>
+  </h1>
+  <p class="hero-tagline">Every language tells a story.</p>
+  <div class="hero-langs">
+    <span class="lang-pill">English</span>
+    <span class="lang-pill">Serbian</span>
+    <span class="lang-pill">Croatian</span>
+    <span class="lang-pill">Slovak</span>
+  </div>
+  <div class="hero-ctas">
+    <a href="#programmes" class="btn btn-primary">Explore Programmes</a>
+    <a href="#about" class="btn btn-outline">Meet Nena</a>
+  </div>
+  <p class="hero-quote">"Words have no power to impress the mind without the exquisite horror of their reality." — Edgar Allan Poe</p>
+</section>
+
+<!-- ============================================================
+     FOUR PILLARS — THE BRAND FAMILY
+     ============================================================ -->
+<section class="pillars" id="pillars">
+  <div class="section-inner">
+    <div class="pillars-intro">
+      <span class="eyebrow">Four Strands. One Family.</span>
+      <h2 class="section-title">Language learning for<br><span class="italic gold">every kind of mind</span></h2>
+      <div class="gold-rule"></div>
+    </div>
+    <div class="pillars-grid">
+
+      <!-- Telltale Languages -->
+      <div class="pillar p-languages">
+        <div class="pillar-accent"></div>
+        <span class="pillar-icon">✒</span>
+        <div class="pillar-label">The Main Brand</div>
+        <div class="pillar-name">Telltale <em>Languages</em></div>
+        <div class="pillar-desc">Language teaching across all ages — groups, coaching, conversational English, Serbian and Croatian. Community programmes, teens, adults, seniors.</div>
+        <a href="#programmes" class="pillar-link">Explore programmes →</a>
+      </div>
+
+      <!-- Telltale Learning -->
+      <div class="pillar p-learning">
+        <div class="pillar-accent"></div>
+        <span class="pillar-icon">🧠</span>
+        <div class="pillar-label">Specialist Sub-Brand</div>
+        <div class="pillar-name">Telltale <em style="color:var(--teal-l)">Learning</em></div>
+        <div class="pillar-desc">ABA-informed practice, dyslexia & dysgraphia support, neurodiverse language learning, multilingual family support. Delivered in EN, SR, HR and SK.</div>
+        <a href="telltale-learning.html" class="pillar-link" style="color:var(--teal-l)">Specialist services →</a>
+      </div>
+
+      <!-- Telltale Wonders -->
+      <div class="pillar p-wonders">
+        <div class="pillar-accent"></div>
+        <span class="pillar-icon">🌍</span>
+        <div class="pillar-label">CLIL & STEM Sub-Brand</div>
+        <div class="pillar-name">Telltale <em style="color:var(--yellow)">Wonders</em></div>
+        <div class="pillar-desc">CLIL-integrated science, arts, history and geography. Summer camps, course series and after-school programmes. In partnership with National Geographic Learning.</div>
+        <a href="telltale-wonders.html" class="pillar-link" style="color:var(--yellow)">Discover more →</a>
+      </div>
+
+      <!-- Telltale Voices -->
+      <div class="pillar p-voices">
+        <div class="pillar-accent"></div>
+        <span class="pillar-icon">🌿</span>
+        <div class="pillar-label">Specialist · International</div>
+        <div class="pillar-name">Telltale <em style="color:var(--sage)">Voices</em></div>
+        <div class="pillar-desc"><em style="color:var(--sage-l)">"Differently Fluent"</em> — specialist multilingual language support for neurodiverse children, teens and adults. Bratislava · Vienna · Online worldwide.</div>
+        <a href="telltale-voices.html" class="pillar-link" style="color:var(--sage)">Every mind has a voice →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT NENA
+     Replace portrait placeholder with your actual photo.
+     ============================================================ -->
+<section class="about" id="about">
+  <div class="section-inner">
+    <div class="about-inner">
+      <div>
+        <span class="eyebrow">About Nena</span>
+        <h2 class="section-title">Not just a professional.<br><span class="italic gold">Someone who actually cares.</span></h2>
+        <div class="gold-rule"></div>
+        <p class="about-body">
+          I teach languages. I have taught English, Serbian and Croatian to children from age two, to teenagers who didn't want to be there, to adults who were convinced they were too old, too slow, too broken for another language.
+        </p>
+        <p class="about-body">
+          The moment I understood what my work <em>really</em> was — my son lined up laminated planets on the floor. Not by size. By order. Perfect sequence. I didn't teach him that. I just created the conditions. And then I got out of the way. That is what I try to do for every person I work with.
+        </p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">22+</span><span class="stat-lbl">Years Teaching</span></div>
+          <div class="stat"><span class="stat-num">600+</span><span class="stat-lbl">Students</span></div>
+          <div class="stat"><span class="stat-num">4</span><span class="stat-lbl">Languages</span></div>
+        </div>
+      </div>
+      <div class="about-portrait">
+        <!-- REPLACE WITH: <img src="your-photo.jpg" alt="Nena Popovic"> -->
+        <div class="portrait-placeholder">
+          <span class="icon">✒</span>
+          <p>ADD YOUR PHOTO HERE</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PROGRAMMES PREVIEW
+     Add/remove .prog blocks as needed.
+     ============================================================ -->
+<section class="programmes" id="programmes">
+  <div class="section-inner">
+    <div class="progs-header">
+      <div>
+        <span class="eyebrow">Programmes</span>
+        <h2 class="section-title">Something for<br><span class="italic gold">everyone</span></h2>
+        <div class="gold-rule"></div>
+      </div>
+      <p class="section-intro">From Saturday morning Mortimer classes to NeuroLanguage Coaching for adults — every programme is built around real people, not textbooks.</p>
+    </div>
+    <div class="progs-grid">
+
+      <div class="prog">
+        <span class="prog-icon">🐴</span>
+        <div class="prog-name">Mortimer English Club</div>
+        <span class="prog-tag">Children · Ages 3–10 · Already Running</span>
+        <div class="prog-desc">International proven methodology — English from age 3 through songs, games, stories and movement. English for Minis & English for Children.</div>
+        <div class="prog-price">from €39/month at VEDKO Stupava</div>
+      </div>
+
+      <div class="prog">
+        <span class="prog-icon">☕</span>
+        <div class="prog-name">Coffee & Convo</div>
+        <span class="prog-tag">Adults · All Levels · Weekly</span>
+        <div class="prog-desc">Weekly conversational English group. Friendly, no pressure, no homework. Just real English in good company.</div>
+        <div class="prog-price">from €129/semester</div>
+      </div>
+
+      <div class="prog">
+        <span class="prog-icon">🧭</span>
+        <div class="prog-name">Teen Hero Quests</div>
+        <span class="prog-tag">Teens 10–14 · Mortimer Method</span>
+        <div class="prog-desc">English teenagers actually want — challenges, games, real communication. No textbook-and-worksheet.</div>
+        <div class="prog-price">from €129/semester</div>
+      </div>
+
+      <div class="prog">
+        <span class="prog-icon">🎙</span>
+        <div class="prog-name">Unscripted</div>
+        <span class="prog-tag">Teens 13–17 · B1+ · Conversation</span>
+        <div class="prog-desc">Debates, discussions, real topics. No script — just real English. For teenagers ready to actually use the language.</div>
+        <div class="prog-price">from €129/semester</div>
+      </div>
+
+      <div class="prog">
+        <span class="prog-icon">📖</span>
+        <div class="prog-name">Timeless Tales</div>
+        <span class="prog-tag">Seniors 55+ · Gentle Pace</span>
+        <div class="prog-desc">Gentle, social, joyful English. Stories, culture, conversation. Progress measured in stories told — not tests passed.</div>
+        <div class="prog-price">from €99/semester</div>
+      </div>
+
+      <div class="prog">
+        <span class="prog-icon">🌍</span>
+        <div class="prog-name">Balkán na dosah</div>
+        <span class="prog-tag">Serbian & Croatian · All Ages · Online</span>
+        <div class="prog-desc">Serbian and Croatian taught by a native speaker. For expats, diaspora families and culture enthusiasts. Online worldwide.</div>
+        <div class="prog-price">from €129/semester</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT
+     Replace email/phone with your details.
+     ============================================================ -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <span class="eyebrow">Get in Touch</span>
+    <h2 class="contact-title">
+      Let's find<br>
+      the right <span class="italic gold">programme</span><br>
+      for you.
+    </h2>
+    <p class="contact-sub">A free 20-minute consultation before every enrolment. No obligation, no pressure — just a conversation about what you're looking for.</p>
+    <div class="contact-cards">
+      <a href="mailto:telltalelanguages@gmail.com" class="contact-card">
+        <span class="contact-card-icon">✉</span>
+        <span class="contact-card-label">Email</span>
+        <div class="contact-card-val">telltalelanguages@gmail.com</div>
+      </a>
+      <a href="tel:+421950828322" class="contact-card">
+        <span class="contact-card-icon">☎</span>
+        <span class="contact-card-label">Phone & WhatsApp</span>
+        <div class="contact-card-val">+421 950 828 322</div>
+      </a>
+    </div>
+    <p class="contact-note">
+      Also via VEDKO Educentrum · Hlavná 57, Stupava · vedko@vedko.sk · 0903 024 615<br>
+      Sessions available in English, Serbian, Croatian and Slovak.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-name">✒ TELLTALE LANGUAGES</div>
+      <div class="footer-tagline">"Every language tells a story."</div>
+      <div class="footer-family">
+        <a href="telltale-learning.html">Telltale Learning</a>
+        <a href="telltale-wonders.html">Telltale Wonders</a>
+        <a href="telltale-voices.html">Telltale Voices</a>
+        <a href="vedko-languages-hub-page.html">VEDKO HUB</a>
+      </div>
+    </div>
+    <div class="footer-contact">
+      Nena Popovic<br>
+      telltalelanguages@gmail.com<br>
+      +421 950 828 322<br>
+      Bratislava · Vienna · Online worldwide
+    </div>
+  </div>
+  <div class="footer-base">
+    <div class="footer-copy">© 2026 Telltale Languages · Nena Popovic · All rights reserved</div>
+    <div class="footer-copy">In partnership with VEDKO Educentrum, Stupava</div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     SMOOTH SCROLL & NAV ACTIVE STATE
+     ============================================================ -->
+<script>
+// Highlight active nav on scroll
+window.addEventListener('scroll', () => {
+  const sections = document.querySelectorAll('section[id]');
+  const links = document.querySelectorAll('.nav-links a:not(.nav-cta)');
+  let current = '';
+  sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 100) current = s.id;
+  });
+  links.forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+  });
+  // Nav shadow on scroll
+  document.querySelector('nav').style.boxShadow =
+    window.scrollY > 40 ? '0 2px 32px rgba(0,0,0,.4)' : 'none';
+});
+
+// Fade-in on scroll
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.pillar, .prog, .stat').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(16px)';
+  el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+  observer.observe(el);
+});
+</script>
+
+</body>
+</html>
